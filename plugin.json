@@ -1,0 +1,17 @@
+{
+  "name": "str-cofounder-equity-vesting-split",
+  "displayName": "Fair Co-Founder Equity Splits, 4-Year Vesting, and 1-Year Cliffs (Chia cổ phần đồng sáng lập công bằng, lịch Vesting 4 năm và Cliff 1 năm)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/str-cofounder-equity-vesting-split",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Fair Co-Founder Equity Splits, 4-Year Vesting, and 1-Year Cliffs | Chia cổ phần đồng sáng lập công bằng, lịch Vesting 4 năm và Cliff 1 năm - Thiết kế tỷ lệ chia cổ phần đồng sáng lập",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply str-cofounder-equity-vesting-split (Chia cổ phần đồng sáng lập công bằng, lịch Vesting 4 năm và Cliff 1 năm) to my current task",
+    "Validate inputs and checklist for str-cofounder-equity-vesting-split"
+  ]
+}
